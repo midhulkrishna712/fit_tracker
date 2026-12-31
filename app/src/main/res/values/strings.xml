@@ -1,0 +1,88 @@
+<resources>
+    <string name="app_name">CampusFit</string>
+
+    <!-- Navigation -->
+    <string name="nav_today">Today</string>
+    <string name="nav_week">Week</string>
+
+    <!-- Header & Actions -->
+    <string name="action_clear_all">Clear all data</string>
+    <string name="action_log_activity">Log activity</string>
+    <string name="action_add_water">+250 mL</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit_goal">Goal: %1$d min</string>
+    <string name="cd_edit_goal">Edit daily active minute goal, currently %1$d minutes</string>
+    <string name="cd_clear_all">Clear all saved data</string>
+    <string name="cd_undo_water">Undo last water drink today</string>
+    <string name="cd_add_water">Add 250 millilitres of water</string>
+    <string name="cd_delete_entry">Delete %1$s, %2$d minutes</string>
+    <string name="cd_progress_ring">Active minutes progress: %1$d of %2$d minutes, %3$d percent</string>
+    <string name="cd_day_bar">%1$s, %2$d active minutes</string>
+    <string name="cd_day_bar_today">%1$s, today, %2$d active minutes</string>
+
+    <!-- Today Screen -->
+    <string name="today_active_minutes_label">active minutes</string>
+    <string name="today_minutes_unit">min</string>
+    <string name="today_goal_of">of %1$d min goal</string>
+    <string name="today_goal_remaining">%1$d min to go</string>
+    <string name="today_goal_reached">Goal reached</string>
+    <string name="today_goal_reached_extra">Goal reached (+%1$d min)</string>
+    <string name="today_water_title">Water</string>
+    <string name="today_water_value">%1$d mL</string>
+    <string name="today_water_subtitle">250 mL per tap</string>
+    <string name="today_water_empty_hint">Tap +250 mL after a sip</string>
+    <string name="today_entries_title">Today\'s entries</string>
+    <string name="today_entries_empty_title">No activities yet</string>
+    <string name="today_entries_empty_body">Log a quick walk, gym session, or game between lectures.</string>
+    <string name="today_entries_count">%1$d logged</string>
+
+    <!-- Activity Types -->
+    <string name="activity_walking">Walking</string>
+    <string name="activity_cycling">Cycling</string>
+    <string name="activity_badminton">Badminton</string>
+    <string name="activity_gym">Gym</string>
+    <string name="activity_other">Other</string>
+
+    <!-- Log Activity Sheet -->
+    <string name="log_sheet_title">Log activity</string>
+    <string name="log_sheet_type_label">Activity</string>
+    <string name="log_sheet_minutes_label">Whole minutes (1–1440)</string>
+    <string name="log_sheet_minutes_placeholder">e.g. 15</string>
+    <string name="error_minutes_empty">Enter the number of minutes.</string>
+    <string name="error_minutes_whole">Enter a whole number only (no decimals or symbols).</string>
+    <string name="error_minutes_range">Enter a value from 1 to 1440 minutes.</string>
+
+    <!-- Edit Goal Dialog -->
+    <string name="goal_dialog_title">Daily goal</string>
+    <string name="goal_dialog_body">Set your target active minutes for each day.</string>
+    <string name="goal_dialog_label">Goal minutes (1–1440)</string>
+    <string name="error_goal_empty">Enter a daily goal in minutes.</string>
+    <string name="error_goal_whole">Enter a whole number only.</string>
+    <string name="error_goal_range">Enter a positive whole number from 1 to 1440.</string>
+
+    <!-- Clear All Dialog -->
+    <string name="clear_dialog_title">Clear all data?</string>
+    <string name="clear_dialog_body">This removes all activity and water entries from this device and resets your daily goal to 30 minutes. This cannot be undone.</string>
+    <string name="clear_dialog_confirm">Clear all</string>
+
+    <!-- Week Screen -->
+    <string name="week_title">Last 7 days</string>
+    <string name="week_total_label">Weekly total</string>
+    <string name="week_goal_days_summary">%1$d of 7 days hit %2$d min goal</string>
+    <string name="week_chart_title">Active minutes by day</string>
+    <string name="week_chart_empty_note">No activity logged in the last 7 days yet. Your daily bars will appear here as you log.</string>
+    <string name="week_goal_line_label">%1$d min goal</string>
+    <string name="week_today_badge">Today</string>
+    <string name="week_selected_day_empty">No activities logged on this day.</string>
+    <string name="week_selected_day_water">%1$d mL water</string>
+    <string name="week_selected_day_minutes">%1$d min active</string>
+
+    <!-- Snackbars -->
+    <string name="snackbar_entry_deleted">Deleted %1$s (%2$d min)</string>
+    <string name="snackbar_activity_saved">Logged %1$s (%2$d min)</string>
+    <string name="snackbar_goal_updated">Daily goal set to %1$d min</string>
+    <string name="snackbar_data_cleared">All data cleared</string>
+</resources>
